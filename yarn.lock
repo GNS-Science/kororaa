@@ -7841,7 +7841,7 @@ __metadata:
     relay-compiler: "npm:^21.0.1"
     remark-gfm: "npm:^4.0.1"
     typescript: "npm:^6.0.3"
-    uuid: "npm:^13.0.0"
+    uuid: "npm:^14.0.0"
     vite: "npm:8"
     vite-plugin-relay: "npm:^2.1.0"
     vitest: "npm:^5.1.1"
