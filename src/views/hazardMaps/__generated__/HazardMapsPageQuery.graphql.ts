@@ -12,12 +12,7 @@ export type ColourScaleNormalise = "LIN" | "LOG" | "%future added value";
 export type ContentFormatEnum = "Markdown" | "Raw" | "%future added value";
 export type ContentStatusEnum = "Deprecated" | "Draft" | "Published" | "Undefined" | "%future added value";
 export type RegionGrid =
-  | "NZ_0_1_NB_1_0"
-  | "NZ_0_1_NB_1_1"
-  | "NZ_0_2_NB_1_1"
-  | "WLG_0_01_nb_1_1"
-  | "WLG_0_05_nb_1_1"
-  | "%future added value";
+  "NZ_0_1_NB_1_0" | "NZ_0_1_NB_1_1" | "NZ_0_2_NB_1_1" | "WLG_0_01_nb_1_1" | "WLG_0_05_nb_1_1" | "%future added value";
 export type HazardMapsPageQuery$variables = {
   agg?: string | null | undefined;
   color_scale?: string | null | undefined;
