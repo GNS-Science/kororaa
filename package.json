@@ -15,7 +15,7 @@
     "react": "^19.2.0",
     "react-csv": "^2.2.2",
     "react-dom": "^19.2.0",
-    "react-ga4": "^2.1.0",
+    "react-ga4": "^3.0.1",
     "react-markdown": "^10.1.0",
     "react-relay": "^20.1.1",
     "react-router-dom": "^7.9.6",
