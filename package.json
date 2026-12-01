@@ -121,7 +121,6 @@
     "graphql": "16.13.2",
     "js-yaml": "4.1.1",
     "esbuild": "0.28.0",
-    "postcss": "8.5.12",
     "protocol-buffers-schema": "3.6.1",
     "tar": "7.5.13",
     "yaml": "2.8.3"
