@@ -121,7 +121,6 @@
     "graphql": "16.13.2",
     "js-yaml": "4.1.1",
     "esbuild": "0.28.0",
-    "@isaacs/brace-expansion": "5.0.1",
     "handlebars": "4.7.9",
     "ip-address": "10.1.1",
     "mdast-util-to-hast": "13.2.1",
