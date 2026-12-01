@@ -106,7 +106,7 @@
     "msw": "2.12.3",
     "prettier": "^3.7.3",
     "relay-compiler": "^20.1.1",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "vitest": "^4.0.14"
   },
   "msw": {
