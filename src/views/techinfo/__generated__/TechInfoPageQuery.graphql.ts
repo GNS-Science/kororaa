@@ -1,7 +1,6 @@
 /**
- * @generated SignedSource<<f39775593ad5e4780380383105b346bf>>
+ * @generated SignedSource<<a1735da1704a77ce55f09f4bdac0c4f2>>
  * @lightSyntaxTransform
- * @nogrep
  */
 
 /* tslint:disable */
@@ -134,7 +133,7 @@ const node: ConcreteRequest = (function () {
       kind: "Fragment",
       metadata: null,
       name: "TechInfoPageQuery",
-      selections: v0 /*: any*/,
+      selections: v0 /*:: as any*/,
       type: "Query",
       abstractKey: null,
     },
@@ -143,7 +142,7 @@ const node: ConcreteRequest = (function () {
       argumentDefinitions: [],
       kind: "Operation",
       name: "TechInfoPageQuery",
-      selections: v0 /*: any*/,
+      selections: v0 /*:: as any*/,
     },
     params: {
       cacheID: "fbccbd6dc415b9ee1945abb36cacf633",

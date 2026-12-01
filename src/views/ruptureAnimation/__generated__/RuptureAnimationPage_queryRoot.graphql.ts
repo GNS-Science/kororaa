@@ -1,7 +1,6 @@
 /**
- * @generated SignedSource<<f167ac1e42209f517641e160a30906ac>>
+ * @generated SignedSource<<41db8e789f4ba5280ef75e61ba5c57d6>>
  * @lightSyntaxTransform
- * @nogrep
  */
 
 /* tslint:disable */
@@ -78,7 +77,7 @@ const node: ReaderFragment = (function () {
           count: "first",
           cursor: "after",
           direction: "forward",
-          path: v0 /*: any*/,
+          path: v0 /*:: as any*/,
         },
       ],
       refetch: {
@@ -88,7 +87,7 @@ const node: ReaderFragment = (function () {
             cursor: "after",
           },
           backward: null,
-          path: v0 /*: any*/,
+          path: v0 /*:: as any*/,
         },
         fragmentPathInResult: [],
         operation: RuptureAnimationPagePaginationQuery_graphql,
