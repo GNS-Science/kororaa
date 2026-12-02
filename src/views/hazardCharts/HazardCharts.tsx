@@ -60,6 +60,13 @@ const ChartContainer = styled(Box)(({ theme }) => ({
   },
 }));
 
+// @visx/responsive v4 ParentSize renders children in an absolutely positioned,
+// overflow-hidden box, so the wrapper needs its own height. Charts are width * 0.75.
+const ChartWrapper = styled("div")({
+  width: "100%",
+  aspectRatio: "4 / 3",
+});
+
 const HazardCharts: React.FC<HazardChartsProps> = ({ data, state, dispatch }: HazardChartsProps) => {
   const locationList = useMemo(() => getLocationList(data), [data]);
   const allCurveGroups = useMemo(() => getAllCurveGroups(data), [data]);
@@ -105,7 +112,7 @@ const HazardCharts: React.FC<HazardChartsProps> = ({ data, state, dispatch }: Ha
       <HazardChartsContainer data-testid="hazardChartsContainer">
         <ChartContainer>
           <HazardChartsSettings data={data} spectral={false} state={state} dispatch={dispatch} />
-          <div id="hazardChart">
+          <ChartWrapper id="hazardChart">
             <GroupCurveChartResponsive
               scaleType={state.hazardXScale}
               yScaleType={"log"}
@@ -125,12 +132,12 @@ const HazardCharts: React.FC<HazardChartsProps> = ({ data, state, dispatch }: Ha
               numTickX={state.hazardXScale === "linear" ? null : 2}
               yTickFormat={(v: number | { valueOf(): number }) => v.valueOf().toExponential(1)}
             />
-          </div>
+          </ChartWrapper>
         </ChartContainer>
         {state.poe && (
           <ChartContainer>
             <HazardChartsSettings data={data} spectral={true} state={state} dispatch={dispatch} />
-            <div id="spectraChart">
+            <ChartWrapper id="spectraChart">
               <GroupCurveChartResponsive
                 testId="sa-chart"
                 spectral={true}
@@ -152,7 +159,7 @@ const HazardCharts: React.FC<HazardChartsProps> = ({ data, state, dispatch }: Ha
                 timePeriod={state.timePeriod}
                 numTickX={state.spectraXScale === "linear" ? null : 2}
               />
-            </div>
+            </ChartWrapper>
           </ChartContainer>
         )}
       </HazardChartsContainer>

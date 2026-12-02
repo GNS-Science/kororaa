@@ -59,11 +59,7 @@ describe("ComboRuptureMapPage", () => {
 
   it("Displays geojson when selected", () => {
     cy.get('[data-testid="ChevronRightIcon"]').click({ force: true });
-    cy.get(
-      '[class="MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium MuiAutocomplete-popupIndicator css-2y136s-MuiButtonBase-root-MuiIconButton-root-MuiAutocomplete-popupIndicator"]',
-    )
-      .first()
-      .click({ force: true });
+    cy.get(".MuiAutocomplete-popupIndicator").first().click({ force: true });
     cy.contains("Alexander").click();
     cy.realPress("{esc}");
     cy.get('[id="mui-component-select-Locations"]').click({ force: true });

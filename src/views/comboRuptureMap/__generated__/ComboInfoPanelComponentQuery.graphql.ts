@@ -1,7 +1,6 @@
 /**
- * @generated SignedSource<<8f974e8a0460762dba5125c6192b75fc>>
+ * @generated SignedSource<<a1f9a9eb8de9ced9d9a9c2b4d4b358d9>>
  * @lightSyntaxTransform
- * @nogrep
  */
 
 /* tslint:disable */
@@ -147,29 +146,29 @@ const node: ConcreteRequest = (function () {
     };
   return {
     fragment: {
-      argumentDefinitions: [v0 /*: any*/, v1 /*: any*/, v2 /*: any*/],
+      argumentDefinitions: [v0 /*:: as any*/, v1 /*:: as any*/, v2 /*:: as any*/],
       kind: "Fragment",
       metadata: null,
       name: "ComboInfoPanelComponentQuery",
       selections: [
         {
           alias: null,
-          args: v3 /*: any*/,
+          args: v3 /*:: as any*/,
           concreteType: "CompositeRuptureDetail",
           kind: "LinkedField",
           name: "SOLVIS_composite_rupture_detail",
           plural: false,
           selections: [
-            v4 /*: any*/,
-            v5 /*: any*/,
-            v6 /*: any*/,
-            v7 /*: any*/,
-            v8 /*: any*/,
-            v9 /*: any*/,
-            v10 /*: any*/,
-            v11 /*: any*/,
-            v12 /*: any*/,
-            v13 /*: any*/,
+            v4 /*:: as any*/,
+            v5 /*:: as any*/,
+            v6 /*:: as any*/,
+            v7 /*:: as any*/,
+            v8 /*:: as any*/,
+            v9 /*:: as any*/,
+            v10 /*:: as any*/,
+            v11 /*:: as any*/,
+            v12 /*:: as any*/,
+            v13 /*:: as any*/,
           ],
           storageKey: null,
         },
@@ -179,28 +178,28 @@ const node: ConcreteRequest = (function () {
     },
     kind: "Request",
     operation: {
-      argumentDefinitions: [v1 /*: any*/, v2 /*: any*/, v0 /*: any*/],
+      argumentDefinitions: [v1 /*:: as any*/, v2 /*:: as any*/, v0 /*:: as any*/],
       kind: "Operation",
       name: "ComboInfoPanelComponentQuery",
       selections: [
         {
           alias: null,
-          args: v3 /*: any*/,
+          args: v3 /*:: as any*/,
           concreteType: "CompositeRuptureDetail",
           kind: "LinkedField",
           name: "SOLVIS_composite_rupture_detail",
           plural: false,
           selections: [
-            v4 /*: any*/,
-            v5 /*: any*/,
-            v6 /*: any*/,
-            v7 /*: any*/,
-            v8 /*: any*/,
-            v9 /*: any*/,
-            v10 /*: any*/,
-            v11 /*: any*/,
-            v12 /*: any*/,
-            v13 /*: any*/,
+            v4 /*:: as any*/,
+            v5 /*:: as any*/,
+            v6 /*:: as any*/,
+            v7 /*:: as any*/,
+            v8 /*:: as any*/,
+            v9 /*:: as any*/,
+            v10 /*:: as any*/,
+            v11 /*:: as any*/,
+            v12 /*:: as any*/,
+            v13 /*:: as any*/,
             {
               alias: null,
               args: null,

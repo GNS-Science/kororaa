@@ -1,7 +1,6 @@
 /**
- * @generated SignedSource<<6c51e0a941788d32c45853d8c1fd44ba>>
+ * @generated SignedSource<<6b5035e2dee63ef7ddab6736ba89f630>>
  * @lightSyntaxTransform
- * @nogrep
  */
 
 /* tslint:disable */
@@ -134,7 +133,7 @@ const node: ConcreteRequest = (function () {
       kind: "Fragment",
       metadata: null,
       name: "HazardChartsPageQuery",
-      selections: v0 /*: any*/,
+      selections: v0 /*:: as any*/,
       type: "Query",
       abstractKey: null,
     },
@@ -143,7 +142,7 @@ const node: ConcreteRequest = (function () {
       argumentDefinitions: [],
       kind: "Operation",
       name: "HazardChartsPageQuery",
-      selections: v0 /*: any*/,
+      selections: v0 /*:: as any*/,
     },
     params: {
       cacheID: "05713ebf3afbbccd5c27eb8dfda108c4",

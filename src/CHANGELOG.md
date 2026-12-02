@@ -17,6 +17,9 @@ All notable changes to this project will be documented in this file.
   icon path)
 - Remove NIWA from the partner logos, as NIWA is now part of Earth Sciences New Zealand
 - Header background and headings use ESNZ Dark Blue (#062D51)
+- `@gns-science/toshi-nest` 4.2.0 is installed from npmjs; a GitHub token is no longer needed
+- Development requires Node.js 22.22.2+ or 24.15+ (jsdom 31)
+- Upgrade to TypeScript 6, Vitest 5, ESLint 10, Cypress 16, MSW 3 and Relay 21
 
 ## v1.2.14 - 2026-09-08
 
