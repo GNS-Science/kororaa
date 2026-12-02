@@ -1,7 +1,6 @@
 /**
- * @generated SignedSource<<abe9f350ae4165f886cdd68eceb0e95f>>
+ * @generated SignedSource<<b4cc9552b54b84975cba3bbf16a8a268>>
  * @lightSyntaxTransform
- * @nogrep
  */
 
 /* tslint:disable */
@@ -274,20 +273,34 @@ const node: ConcreteRequest = (function () {
     ];
   return {
     fragment: {
-      argumentDefinitions: [v0 /*: any*/, v1 /*: any*/, v2 /*: any*/, v3 /*: any*/, v4 /*: any*/, v5 /*: any*/],
+      argumentDefinitions: [
+        v0 /*:: as any*/,
+        v1 /*:: as any*/,
+        v2 /*:: as any*/,
+        v3 /*:: as any*/,
+        v4 /*:: as any*/,
+        v5 /*:: as any*/,
+      ],
       kind: "Fragment",
       metadata: null,
       name: "HazardChartsPlotsViewQuery",
-      selections: v6 /*: any*/,
+      selections: v6 /*:: as any*/,
       type: "Query",
       abstractKey: null,
     },
     kind: "Request",
     operation: {
-      argumentDefinitions: [v1 /*: any*/, v5 /*: any*/, v2 /*: any*/, v3 /*: any*/, v0 /*: any*/, v4 /*: any*/],
+      argumentDefinitions: [
+        v1 /*:: as any*/,
+        v5 /*:: as any*/,
+        v2 /*:: as any*/,
+        v3 /*:: as any*/,
+        v0 /*:: as any*/,
+        v4 /*:: as any*/,
+      ],
       kind: "Operation",
       name: "HazardChartsPlotsViewQuery",
-      selections: v6 /*: any*/,
+      selections: v6 /*:: as any*/,
     },
     params: {
       cacheID: "abc3434508bddc1a158cce78bfbeda81",

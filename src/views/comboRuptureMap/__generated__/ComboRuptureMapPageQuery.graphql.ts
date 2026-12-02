@@ -1,7 +1,6 @@
 /**
- * @generated SignedSource<<19466217bdab1c41889d287bba300a9e>>
+ * @generated SignedSource<<f2d877a7f5e2d47325d871c8bfd48e36>>
  * @lightSyntaxTransform
- * @nogrep
  */
 
 /* tslint:disable */
@@ -230,7 +229,7 @@ const node: ConcreteRequest = (function () {
       name: "location_ids",
       variableName: "location_ids",
     },
-    v14 = [v13 /*: any*/],
+    v14 = [v13 /*:: as any*/],
     v15 = {
       alias: null,
       args: null,
@@ -253,7 +252,7 @@ const node: ConcreteRequest = (function () {
     v18 = {
       alias: null,
       args: [
-        v17 /*: any*/,
+        v17 /*:: as any*/,
         {
           kind: "Literal",
           name: "style",
@@ -282,7 +281,7 @@ const node: ConcreteRequest = (function () {
           name: "fault_system",
           variableName: "fault_system",
         },
-        v13 /*: any*/,
+        v13 /*:: as any*/,
         {
           kind: "Variable",
           name: "maximum_mag",
@@ -308,14 +307,14 @@ const node: ConcreteRequest = (function () {
           name: "model_id",
           variableName: "model_id",
         },
-        v17 /*: any*/,
+        v17 /*:: as any*/,
       ],
       kind: "ObjectValue",
       name: "filter",
     },
     v20 = {
       alias: null,
-      args: [v19 /*: any*/],
+      args: [v19 /*:: as any*/],
       concreteType: "CompositeRuptureSections",
       kind: "LinkedField",
       name: "SOLVIS_filter_rupture_sections",
@@ -388,7 +387,7 @@ const node: ConcreteRequest = (function () {
           name: "color_scale",
           plural: false,
           selections: [
-            v16 /*: any*/,
+            v16 /*:: as any*/,
             {
               alias: null,
               args: null,
@@ -472,7 +471,7 @@ const node: ConcreteRequest = (function () {
         name: "after",
         variableName: "after",
       },
-      v19 /*: any*/,
+      v19 /*:: as any*/,
       {
         kind: "Variable",
         name: "first",
@@ -501,27 +500,27 @@ const node: ConcreteRequest = (function () {
   return {
     fragment: {
       argumentDefinitions: [
-        v0 /*: any*/,
-        v1 /*: any*/,
-        v2 /*: any*/,
-        v3 /*: any*/,
-        v4 /*: any*/,
-        v5 /*: any*/,
-        v6 /*: any*/,
-        v7 /*: any*/,
-        v8 /*: any*/,
-        v9 /*: any*/,
-        v10 /*: any*/,
-        v11 /*: any*/,
+        v0 /*:: as any*/,
+        v1 /*:: as any*/,
+        v2 /*:: as any*/,
+        v3 /*:: as any*/,
+        v4 /*:: as any*/,
+        v5 /*:: as any*/,
+        v6 /*:: as any*/,
+        v7 /*:: as any*/,
+        v8 /*:: as any*/,
+        v9 /*:: as any*/,
+        v10 /*:: as any*/,
+        v11 /*:: as any*/,
       ],
       kind: "Fragment",
       metadata: null,
       name: "ComboRuptureMapPageQuery",
       selections: [
-        v12 /*: any*/,
+        v12 /*:: as any*/,
         {
           alias: null,
-          args: v14 /*: any*/,
+          args: v14 /*:: as any*/,
           concreteType: "LocationDetailConnection",
           kind: "LinkedField",
           name: "SOLVIS_locations_by_id",
@@ -542,7 +541,7 @@ const node: ConcreteRequest = (function () {
                   kind: "LinkedField",
                   name: "node",
                   plural: false,
-                  selections: [v15 /*: any*/, v16 /*: any*/, v18 /*: any*/],
+                  selections: [v15 /*:: as any*/, v16 /*:: as any*/, v18 /*:: as any*/],
                   storageKey: null,
                 },
               ],
@@ -551,19 +550,19 @@ const node: ConcreteRequest = (function () {
           ],
           storageKey: null,
         },
-        v20 /*: any*/,
+        v20 /*:: as any*/,
         {
           alias: null,
-          args: v21 /*: any*/,
+          args: v21 /*:: as any*/,
           concreteType: "RuptureDetailConnection",
           kind: "LinkedField",
           name: "SOLVIS_filter_ruptures",
           plural: false,
-          selections: [v22 /*: any*/],
+          selections: [v22 /*:: as any*/],
           storageKey: null,
         },
         {
-          args: v21 /*: any*/,
+          args: v21 /*:: as any*/,
           kind: "FragmentSpread",
           name: "RuptureAnimationPage_queryRoot",
         },
@@ -574,26 +573,26 @@ const node: ConcreteRequest = (function () {
     kind: "Request",
     operation: {
       argumentDefinitions: [
-        v3 /*: any*/,
-        v0 /*: any*/,
-        v9 /*: any*/,
-        v2 /*: any*/,
-        v4 /*: any*/,
-        v10 /*: any*/,
-        v1 /*: any*/,
-        v7 /*: any*/,
-        v5 /*: any*/,
-        v8 /*: any*/,
-        v6 /*: any*/,
-        v11 /*: any*/,
+        v3 /*:: as any*/,
+        v0 /*:: as any*/,
+        v9 /*:: as any*/,
+        v2 /*:: as any*/,
+        v4 /*:: as any*/,
+        v10 /*:: as any*/,
+        v1 /*:: as any*/,
+        v7 /*:: as any*/,
+        v5 /*:: as any*/,
+        v8 /*:: as any*/,
+        v6 /*:: as any*/,
+        v11 /*:: as any*/,
       ],
       kind: "Operation",
       name: "ComboRuptureMapPageQuery",
       selections: [
-        v12 /*: any*/,
+        v12 /*:: as any*/,
         {
           alias: null,
-          args: v14 /*: any*/,
+          args: v14 /*:: as any*/,
           concreteType: "LocationDetailConnection",
           kind: "LinkedField",
           name: "SOLVIS_locations_by_id",
@@ -614,7 +613,7 @@ const node: ConcreteRequest = (function () {
                   kind: "LinkedField",
                   name: "node",
                   plural: false,
-                  selections: [v15 /*: any*/, v16 /*: any*/, v18 /*: any*/, v23 /*: any*/],
+                  selections: [v15 /*:: as any*/, v16 /*:: as any*/, v18 /*:: as any*/, v23 /*:: as any*/],
                   storageKey: null,
                 },
               ],
@@ -623,16 +622,16 @@ const node: ConcreteRequest = (function () {
           ],
           storageKey: null,
         },
-        v20 /*: any*/,
+        v20 /*:: as any*/,
         {
           alias: null,
-          args: v21 /*: any*/,
+          args: v21 /*:: as any*/,
           concreteType: "RuptureDetailConnection",
           kind: "LinkedField",
           name: "SOLVIS_filter_ruptures",
           plural: false,
           selections: [
-            v22 /*: any*/,
+            v22 /*:: as any*/,
             {
               alias: null,
               args: null,
@@ -716,7 +715,7 @@ const node: ConcreteRequest = (function () {
                       name: "length",
                       storageKey: null,
                     },
-                    v23 /*: any*/,
+                    v23 /*:: as any*/,
                     {
                       alias: null,
                       args: null,
@@ -742,7 +741,7 @@ const node: ConcreteRequest = (function () {
         },
         {
           alias: null,
-          args: v21 /*: any*/,
+          args: v21 /*:: as any*/,
           filters: ["filter", "sortby"],
           handle: "connection",
           key: "RuptureAnimationPage_queryRoot_SOLVIS_filter_ruptures",

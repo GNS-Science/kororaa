@@ -16,7 +16,7 @@ export default defineConfig({
     },
     deps: {
       optimizer: {
-        web: {
+        client: {
           include: ["@gns-science/toshi-nest", "react-leaflet-fullscreen-plugin", "leaflet"],
         },
       },

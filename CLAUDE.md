@@ -32,7 +32,7 @@ Requires a `.env` file (copy from `.env.example`) with ~62 variables including:
 - Map/chart configuration (zoom levels, IMTs, VS30s, color scales)
 - `VITE_MSW=test` — enables Mock Service Worker for Cypress E2E tests
 
-The `@gns-science/toshi-nest` package is a private GNS Science dependency hosted on GitHub NPM registry. Installing it requires a GitHub PAT configured in `~/.yarnrc.yml` (see DEVELOPMENT.md).
+The `@gns-science/toshi-nest` package is a public GNS Science dependency hosted on npmjs. No authentication is needed to install it.
 
 ## Architecture
 

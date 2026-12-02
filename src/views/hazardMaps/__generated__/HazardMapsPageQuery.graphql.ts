@@ -1,7 +1,6 @@
 /**
- * @generated SignedSource<<a4b86536a1fd6d86b6ed4072c435d2cc>>
+ * @generated SignedSource<<7fc2da257b44d37eff483e535f8c9a0d>>
  * @lightSyntaxTransform
- * @nogrep
  */
 
 /* tslint:disable */
@@ -13,12 +12,7 @@ export type ColourScaleNormalise = "LIN" | "LOG" | "%future added value";
 export type ContentFormatEnum = "Markdown" | "Raw" | "%future added value";
 export type ContentStatusEnum = "Deprecated" | "Draft" | "Published" | "Undefined" | "%future added value";
 export type RegionGrid =
-  | "NZ_0_1_NB_1_0"
-  | "NZ_0_1_NB_1_1"
-  | "NZ_0_2_NB_1_1"
-  | "WLG_0_01_nb_1_1"
-  | "WLG_0_05_nb_1_1"
-  | "%future added value";
+  "NZ_0_1_NB_1_0" | "NZ_0_1_NB_1_1" | "NZ_0_2_NB_1_1" | "WLG_0_01_nb_1_1" | "WLG_0_05_nb_1_1" | "%future added value";
 export type HazardMapsPageQuery$variables = {
   agg?: string | null | undefined;
   color_scale?: string | null | undefined;
@@ -202,7 +196,7 @@ const node: ConcreteRequest = (function () {
         name: "HAZARD_gridded_hazard",
         plural: false,
         selections: [
-          v12 /*: any*/,
+          v12 /*:: as any*/,
           {
             alias: null,
             args: null,
@@ -333,7 +327,7 @@ const node: ConcreteRequest = (function () {
         name: "KORORAA_textual_content",
         plural: false,
         selections: [
-          v12 /*: any*/,
+          v12 /*:: as any*/,
           {
             alias: null,
             args: null,
@@ -401,45 +395,45 @@ const node: ConcreteRequest = (function () {
   return {
     fragment: {
       argumentDefinitions: [
-        v0 /*: any*/,
-        v1 /*: any*/,
-        v2 /*: any*/,
-        v3 /*: any*/,
-        v4 /*: any*/,
-        v5 /*: any*/,
-        v6 /*: any*/,
-        v7 /*: any*/,
-        v8 /*: any*/,
-        v9 /*: any*/,
-        v10 /*: any*/,
-        v11 /*: any*/,
+        v0 /*:: as any*/,
+        v1 /*:: as any*/,
+        v2 /*:: as any*/,
+        v3 /*:: as any*/,
+        v4 /*:: as any*/,
+        v5 /*:: as any*/,
+        v6 /*:: as any*/,
+        v7 /*:: as any*/,
+        v8 /*:: as any*/,
+        v9 /*:: as any*/,
+        v10 /*:: as any*/,
+        v11 /*:: as any*/,
       ],
       kind: "Fragment",
       metadata: null,
       name: "HazardMapsPageQuery",
-      selections: v13 /*: any*/,
+      selections: v13 /*:: as any*/,
       type: "Query",
       abstractKey: null,
     },
     kind: "Request",
     operation: {
       argumentDefinitions: [
-        v5 /*: any*/,
-        v6 /*: any*/,
-        v7 /*: any*/,
-        v0 /*: any*/,
-        v11 /*: any*/,
-        v8 /*: any*/,
-        v1 /*: any*/,
-        v3 /*: any*/,
-        v4 /*: any*/,
-        v10 /*: any*/,
-        v9 /*: any*/,
-        v2 /*: any*/,
+        v5 /*:: as any*/,
+        v6 /*:: as any*/,
+        v7 /*:: as any*/,
+        v0 /*:: as any*/,
+        v11 /*:: as any*/,
+        v8 /*:: as any*/,
+        v1 /*:: as any*/,
+        v3 /*:: as any*/,
+        v4 /*:: as any*/,
+        v10 /*:: as any*/,
+        v9 /*:: as any*/,
+        v2 /*:: as any*/,
       ],
       kind: "Operation",
       name: "HazardMapsPageQuery",
-      selections: v13 /*: any*/,
+      selections: v13 /*:: as any*/,
     },
     params: {
       cacheID: "854303e1360532e7dd4501a896836528",

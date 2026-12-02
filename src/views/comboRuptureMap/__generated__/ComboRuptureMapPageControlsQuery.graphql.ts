@@ -1,7 +1,6 @@
 /**
- * @generated SignedSource<<3827287756b4cd87d9c2ff1b76822f83>>
+ * @generated SignedSource<<fd548f755cf506778b1d11e353524410>>
  * @lightSyntaxTransform
- * @nogrep
  */
 
 /* tslint:disable */
@@ -148,7 +147,7 @@ const node: ConcreteRequest = (function () {
         kind: "LinkedField",
         name: "KORORAA_textual_content",
         plural: false,
-        selections: v2 /*: any*/,
+        selections: v2 /*:: as any*/,
         storageKey: 'KORORAA_textual_content(index:"rupture_map_faults.md")',
       },
       {
@@ -164,7 +163,7 @@ const node: ConcreteRequest = (function () {
         kind: "LinkedField",
         name: "KORORAA_textual_content",
         plural: false,
-        selections: v2 /*: any*/,
+        selections: v2 /*:: as any*/,
         storageKey: 'KORORAA_textual_content(index:"rupture_map_locations.md")',
       },
       {
@@ -180,7 +179,7 @@ const node: ConcreteRequest = (function () {
         kind: "LinkedField",
         name: "KORORAA_textual_content",
         plural: false,
-        selections: v2 /*: any*/,
+        selections: v2 /*:: as any*/,
         storageKey: 'KORORAA_textual_content(index:"rupture_map_animation.md")',
       },
       {
@@ -196,7 +195,7 @@ const node: ConcreteRequest = (function () {
         kind: "LinkedField",
         name: "KORORAA_textual_content",
         plural: false,
-        selections: v2 /*: any*/,
+        selections: v2 /*:: as any*/,
         storageKey: 'KORORAA_textual_content(index:"rupture_map_rate.md")',
       },
       {
@@ -286,20 +285,20 @@ const node: ConcreteRequest = (function () {
     ];
   return {
     fragment: {
-      argumentDefinitions: [v0 /*: any*/, v1 /*: any*/],
+      argumentDefinitions: [v0 /*:: as any*/, v1 /*:: as any*/],
       kind: "Fragment",
       metadata: null,
       name: "ComboRuptureMapPageControlsQuery",
-      selections: v3 /*: any*/,
+      selections: v3 /*:: as any*/,
       type: "Query",
       abstractKey: null,
     },
     kind: "Request",
     operation: {
-      argumentDefinitions: [v1 /*: any*/, v0 /*: any*/],
+      argumentDefinitions: [v1 /*:: as any*/, v0 /*:: as any*/],
       kind: "Operation",
       name: "ComboRuptureMapPageControlsQuery",
-      selections: v3 /*: any*/,
+      selections: v3 /*:: as any*/,
     },
     params: {
       cacheID: "3c40df4325dbc2bd2d90374733713ef5",

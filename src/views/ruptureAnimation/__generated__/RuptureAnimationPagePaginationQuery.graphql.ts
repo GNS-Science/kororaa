@@ -1,7 +1,6 @@
 /**
- * @generated SignedSource<<dfe32725d611dcbab15f0623d4e08346>>
+ * @generated SignedSource<<d36c0e575d380a73b86b1112171c12bc>>
  * @lightSyntaxTransform
- * @nogrep
  */
 
 /* tslint:disable */
@@ -93,13 +92,13 @@ const node: ConcreteRequest = (function () {
     ];
   return {
     fragment: {
-      argumentDefinitions: v0 /*: any*/,
+      argumentDefinitions: v0 /*:: as any*/,
       kind: "Fragment",
       metadata: null,
       name: "RuptureAnimationPagePaginationQuery",
       selections: [
         {
-          args: v1 /*: any*/,
+          args: v1 /*:: as any*/,
           kind: "FragmentSpread",
           name: "RuptureAnimationPage_queryRoot",
         },
@@ -109,13 +108,13 @@ const node: ConcreteRequest = (function () {
     },
     kind: "Request",
     operation: {
-      argumentDefinitions: v0 /*: any*/,
+      argumentDefinitions: v0 /*:: as any*/,
       kind: "Operation",
       name: "RuptureAnimationPagePaginationQuery",
       selections: [
         {
           alias: null,
-          args: v1 /*: any*/,
+          args: v1 /*:: as any*/,
           concreteType: "RuptureDetailConnection",
           kind: "LinkedField",
           name: "SOLVIS_filter_ruptures",
@@ -236,7 +235,7 @@ const node: ConcreteRequest = (function () {
         },
         {
           alias: null,
-          args: v1 /*: any*/,
+          args: v1 /*:: as any*/,
           filters: ["filter", "sortby"],
           handle: "connection",
           key: "RuptureAnimationPage_queryRoot_SOLVIS_filter_ruptures",

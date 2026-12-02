@@ -1,4 +1,5 @@
-import { graphql, HttpResponse } from "msw";
+import { HttpResponse } from "msw";
+import { graphql as mswGraphql } from "msw/graphql";
 import {
   wellington400Response,
   wellingtonChristchurchResponse,
@@ -16,6 +17,9 @@ import { multiRupturePageCrustalGYMCHC100km } from "./mockData/multiRupturePageM
 import { multiRupturePageLocationsNoRuptures } from "./mockData/multiRupturePageMocks/multiRupturePageLocationsNoRuptures";
 import { textual_content_tech_info, textual_content_science_reports } from "./mockData/textMocks";
 import { disaggregation_reports } from "./mockData/disaggregationMocks/disaggregationQuery";
+
+// match GraphQL operations on any endpoint
+const graphql = mswGraphql.link("*");
 
 export const handlers = [
   graphql.query("HazardChartsPlotsViewQuery", ({ variables }) => {
